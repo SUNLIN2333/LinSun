@@ -1,23 +1,30 @@
 # Hi, I'm Lin Sun
-Independent Researcher | Philosophy · Cosmology · Theoretical Physics
+🔭 Independent Researcher | Philosophy · Cosmology · Theoretical Physics
 
-> Exploring the boundary between information emergence, cosmology, and the foundation of physical laws.
+> Induction from phenomena, not axiomatic extrapolation.
 
-🔭 Research Interests
-- Hubble tension, KBC void, cosmic distance duality relation
-- Information-theoretic emergence & causal framework
-- AQFT, modular flow, thermal time, and quantum-classical interface
-- AI safety, self-verification and the epistemic limit of large models
 
-📚 Preprints & Works
-- Working on cosmological anomalies and the phenomenology of local underdensity
-- Developing an information-based emergent framework for complex systems
-- Manuscripts submitted to preprint platforms for open discussion
 
-📬 Contact
-Email: contact@sunl-xiv.com
-Preprints: coming soon
+<!-- 动态随机标语卡片，每次刷新切换 -->
+
+
+## 📌 Research Focus
+- Hubble Tension, KBC Void, Cosmic Distance Duality Relation
+- Information-theoretic emergence & causal constraint framework
+- AQFT, modular flow, thermal time, quantum-classical boundary
+- AI safety, self-verification, epistemic limits of large language models
+
+## 📂 Works
+- Ongoing manuscripts on cosmic anomalies & local underdensity phenomenology
+- Information emergence framework for complex systems
+- Preprints for open academic discussion
+
+## 📫 Contact
+- Email: contact@sunl-xiv.com
+- Preprints: To be updated
+
+## 🛠️ Tools I use
+`Python` `LaTeX` `JabRef` `ADS` `WPS`
 
 ---
-> "Induction from phenomena, not axiomatic extrapolation."
-
+*Seeking consistent explanations between cosmology, information theory and cognition.*
